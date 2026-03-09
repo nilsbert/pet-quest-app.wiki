@@ -1,707 +1,707 @@
-# Review Wall for Team 7
+# App Store Mirror - Team 7
 
-Welcome to the official App Store Review mirror for Team 7. 
-Your task: Parse these reviews into the Backlog as User Stories, Bugs, or Support Tasks.
+Below are 100 real-world reviews from the App Store. No hints or categories provided. 
+Your objective: Identify potential bugs, user stories, and support issues from these community voices.
 
 ---
 
-### Review #1: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Google Pixel 8 | **Category Hint:** FEATURE
+### Review #1: ⭐️⭐️⭐️⭐️ from Michael Brown
+**Contact:** michael.brown@example.com | **Device:** OnePlus 11
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Bunny without my full login."
+> "The 'High Five' quest seems impossible for my Siamese Cat because of their size. Are there alternative versions of quests for smaller animals? I'm currently stuck on the first level of the training pack."
 
 ---
 
-### Review #2: ⭐️⭐️⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Xiaomi tablet | **Category Hint:** HAPPY
+### Review #2: ⭐️⭐️⭐️⭐️⭐️ from John Davis
+**Contact:** john.davis@example.com | **Device:** iPhone 13 mini
 
-> "Best pet app ever. The community photos of Pet Rock are so cute. Highly recommend!"
+> "The app completely freezes when I try to save the Bearded Dragon's daily walk progress. I've tried restarting my iPhone 13 mini but it happens every time I use the 'New Quest' button. This is really frustrating since I can't track our training sessions."
 
 ---
 
-### Review #3: ⭐️⭐️⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** Google Pixel 8 | **Category Hint:** HAPPY
+### Review #3: ⭐️⭐️⭐️⭐️ from Elizabeth Martinez
+**Contact:** elizabeth.martinez@example.com | **Device:** OnePlus 11
 
-> "So simple yet so effective. My Lizard (Bearded Dragon) and I are bonding like never before. 5 stars!"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #4: ⭐️⭐️⭐️ Review from Goldfish Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #4: ⭐️⭐️⭐️⭐️ from Patricia Davis
+**Contact:** patricia.davis@example.com | **Device:** iPhone 13 mini
 
-> "Why does the app need access to my contacts just to track a Goldfish walk? Seems unnecessary."
+> "The GPS tracking for our Siamese Cat walks is way off on my iPhone 13 mini. It shows us walking through buildings and across the river when we were just in the park. My total distance is also doubled."
 
 ---
 
-### Review #5: ⭐️ Review from Dog Owner
-**Device:** Old Motorola | **Category Hint:** BUG
+### Review #5: ⭐️ from Michael Smith
+**Contact:** michael.smith@example.com | **Device:** Samsung Galaxy S23
 
-> "Sync error! My Old Motorola says I'm Level 5 but my tablet says I'm Level 1. Fix the cloud sync!"
+> "I really love using this for my Corn Snake but I wish there was a way to share profiles with my family. My husband and I both take care of the Corn Snake and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #6: ⭐️⭐️⭐️ Review from Goldfish Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #6: ⭐️⭐️⭐️ from James Garcia
+**Contact:** james.garcia@example.com | **Device:** OnePlus 11
 
-> "I accidentally selected 'Goldfish' but I actually have a Parrot (African Grey). How do I change the species?"
+> "It would be amazing if the app could sync with my smart collar. Tracking Sugar Glider steps manually is a bit tedious and having that data pulled in automatically would be a huge time saver. Love the daily quest ideas though!"
 
 ---
 
-### Review #7: ⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Old Motorola | **Category Hint:** USAGE
+### Review #7: ⭐️⭐️ from James Johnson
+**Contact:** james.johnson@example.com | **Device:** iPhone 13 mini
 
-> "I accidentally selected 'Pet Rock' but I actually have a Hamster. How do I change the species?"
+> "Is there any way to add more than one pet to a single account? I have two Golden Retrievers and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #8: ⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Old Motorola | **Category Hint:** USAGE
+### Review #8: ⭐️⭐️⭐️⭐️⭐️ from John Martinez
+**Contact:** john.martinez@example.com | **Device:** Samsung Galaxy S23
 
-> "Why does the app need access to my contacts just to track a Bunny walk? Seems unnecessary."
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
 
 ---
 
-### Review #9: ⭐️⭐️⭐️⭐️⭐️ Review from Sugar Owner
-**Device:** Samsung S23 | **Category Hint:** HAPPY
+### Review #9: ⭐️⭐️⭐️⭐️ from Elizabeth Williams
+**Contact:** elizabeth.williams@example.com | **Device:** iPhone 15
 
-> "So simple yet so effective. My Sugar Glider and I are bonding like never before. 5 stars!"
+> "The GPS tracking for our French Bulldog walks is way off on my iPhone 15. It shows us walking through buildings and across the river when we were just in the park. My total distance is also doubled."
 
 ---
 
-### Review #10: ⭐️⭐️⭐️ Review from Sugar Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #10: ⭐️⭐️⭐️⭐️⭐️ from Jennifer Martinez
+**Contact:** jennifer.martinez@example.com | **Device:** OnePlus 11
 
-> "Why does the app need access to my contacts just to track a Sugar Glider walk? Seems unnecessary."
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an OnePlus 11 and I'm stuck at the entry page."
 
 ---
 
-### Review #11: ⭐️ Review from Dog Owner
-**Device:** Samsung S23 | **Category Hint:** BUG
+### Review #11: ⭐️⭐️⭐️⭐️ from Linda Smith
+**Contact:** linda.smith@example.com | **Device:** OnePlus 11
 
-> "Total nightmare! My Dog (Golden Retriever) profile deleted itself after the last update. I lost 3 months of data."
+> "The 'High Five' quest seems impossible for my Golden Retriever because of their size. Are there alternative versions of quests for smaller animals? I'm currently stuck on the first level of the training pack."
 
 ---
 
-### Review #12: ⭐️⭐️⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** Google Pixel 8 | **Category Hint:** FEATURE
+### Review #12: ⭐️⭐️ from James Williams
+**Contact:** james.williams@example.com | **Device:** iPhone 15
 
-> "I wish there was an AR mode where I could see digital treats in the park using my Google Pixel 8 camera."
+> "After the last update, all my Siamese Cat's historical logs have disappeared from the app. I had over 50 completed quests saved and now the profile is completely blank. Help!"
 
 ---
 
-### Review #13: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** Xiaomi tablet | **Category Hint:** FEATURE
+### Review #13: ⭐️⭐️⭐️ from Patricia Davis
+**Contact:** patricia.davis@example.com | **Device:** Google Pixel 7
 
-> "Love the app! It would be even better if we could have a 'Group Quest' mode for Dog (Golden Retriever) clubs."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #14: ⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #14: ⭐️⭐️ from James Martinez
+**Contact:** james.martinez@example.com | **Device:** Google Pixel 7
 
-> "How do I reset my password? The link in the settings menu just opens a blank page on my Xiaomi tablet."
+> "I accidentally selected the wrong breed during the initial setup of my Golden Retriever. Is there a way to change the profile details after they've been saved or do I have to delete and start over? I can't find an edit button."
 
 ---
 
-### Review #15: ⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** iPad Air | **Category Hint:** USAGE
+### Review #15: ⭐️⭐️ from William Jones
+**Contact:** william.jones@example.com | **Device:** Samsung Galaxy S23
 
-> "I'm confused about the 'High Five' quest. My Lizard (Bearded Dragon) doesn't have hands. Any tips for reptiles?"
+> "After the last update, all my Holland Lop Bunny's historical logs have disappeared from the app. I had over 50 completed quests saved and now the profile is completely blank. Help!"
 
 ---
 
-### Review #16: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** FEATURE
+### Review #16: ⭐️⭐️⭐️⭐️⭐️ from Linda Johnson
+**Contact:** linda.johnson@example.com | **Device:** OnePlus 11
 
-> "Please add a 'Medical Log' feature to store my Dog (Golden Retriever)'s vaccine records and vet visit notes."
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the OnePlus 11. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #17: ⭐️ Review from Lizard Owner
-**Device:** Samsung S23 | **Category Hint:** BUG
+### Review #17: ⭐️⭐️⭐️⭐️⭐️ from John Miller
+**Contact:** john.miller@example.com | **Device:** iPhone 15
 
-> "Sync error! My Samsung S23 says I'm Level 5 but my tablet says I'm Level 1. Fix the cloud sync!"
+> "Is there any way to add more than one pet to a single account? I have two French Bulldogs and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #18: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** HAPPY
+### Review #18: ⭐️⭐️⭐️ from Elizabeth Williams
+**Contact:** elizabeth.williams@example.com | **Device:** OnePlus 11
 
-> "Finally an app that understands Dog (Golden Retriever) owners. The daily quests are super creative."
+> "My OnePlus 11's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #19: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** iPhone 15 Pro | **Category Hint:** FEATURE
+### Review #19: ⭐️⭐️⭐️ from Michael Martinez
+**Contact:** michael.martinez@example.com | **Device:** iPhone 15
 
-> "I wish there was an AR mode where I could see digital treats in the park using my iPhone 15 Pro camera."
+> "I accidentally selected the wrong breed during the initial setup of my Holland Lop Bunny. Is there a way to change the profile details after they've been saved or do I have to delete and start over? I can't find an edit button."
 
 ---
 
-### Review #20: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Xiaomi tablet | **Category Hint:** HAPPY
+### Review #20: ⭐️⭐️⭐️⭐️ from Mary Brown
+**Contact:** mary.brown@example.com | **Device:** Google Pixel 7
 
-> "Matches my Bunny's energy perfectly. We do 3 quests every morning now."
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
 
 ---
 
-### Review #21: ⭐️ Review from Parrot Owner
-**Device:** iPad Air | **Category Hint:** BUG
+### Review #21: ⭐️⭐️⭐️⭐️⭐️ from Patricia Miller
+**Contact:** patricia.miller@example.com | **Device:** Google Pixel 7
 
-> "Sync error! My iPad Air says I'm Level 5 but my tablet says I'm Level 1. Fix the cloud sync!"
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an Google Pixel 7 and I'm stuck at the entry page."
 
 ---
 
-### Review #22: ⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #22: ⭐️⭐️ from John Davis
+**Contact:** john.davis@example.com | **Device:** iPhone 15
 
-> "Why does the app need access to my contacts just to track a Pet Rock walk? Seems unnecessary."
+> "My iPhone 15's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #23: ⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** Old Motorola | **Category Hint:** USAGE
+### Review #23: ⭐️⭐️⭐️⭐️⭐️ from James Rodriguez
+**Contact:** james.rodriguez@example.com | **Device:** Samsung Galaxy S23
 
-> "I'm confused about the 'High Five' quest. My Hamster doesn't have hands. Any tips for reptiles?"
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the Samsung Galaxy S23. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #24: ⭐️⭐️⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Old Motorola | **Category Hint:** FEATURE
+### Review #24: ⭐️⭐️⭐️⭐️⭐️ from Patricia Rodriguez
+**Contact:** patricia.rodriguez@example.com | **Device:** Google Pixel 7
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Pet Rock without my full login."
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the Google Pixel 7. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #25: ⭐️⭐️⭐️⭐️⭐️ Review from Goldfish Owner
-**Device:** Samsung S23 | **Category Hint:** FEATURE
+### Review #25: ⭐️⭐️⭐️⭐️ from Elizabeth Rodriguez
+**Contact:** elizabeth.rodriguez@example.com | **Device:** Google Pixel 7
 
-> "Great for my Goldfish. Can you add an integration with smart collars so the steps sync automatically?"
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
 
 ---
 
-### Review #26: ⭐️⭐️⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** iPhone 15 Pro | **Category Hint:** HAPPY
+### Review #26: ⭐️⭐️⭐️ from Elizabeth Martinez
+**Contact:** elizabeth.martinez@example.com | **Device:** iPhone 15
 
-> "Best pet app ever. The community photos of Lizard (Bearded Dragon) are so cute. Highly recommend!"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #27: ⭐️ Review from Parrot Owner
-**Device:** Old Motorola | **Category Hint:** BUG
+### Review #27: ⭐️ from Patricia Brown
+**Contact:** patricia.brown@example.com | **Device:** iPhone 13 mini
 
-> "I can't see the 'Finish Quest' button on my Old Motorola. It seems to be hidden behind the footer."
+> "The GPS tracking for our African Grey Parrot walks is way off on my iPhone 13 mini. It shows us walking through buildings and across the river when we were just in the park. My total distance is also doubled."
 
 ---
 
-### Review #28: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Samsung S23 | **Category Hint:** HAPPY
+### Review #28: ⭐️⭐️⭐️ from Jennifer Davis
+**Contact:** jennifer.davis@example.com | **Device:** iPad Pro
 
-> "So simple yet so effective. My Bunny and I are bonding like never before. 5 stars!"
+> "I accidentally selected the wrong breed during the initial setup of my Siamese Cat. Is there a way to change the profile details after they've been saved or do I have to delete and start over? I can't find an edit button."
 
 ---
 
-### Review #29: ⭐️ Review from Bunny Owner
-**Device:** Google Pixel 8 | **Category Hint:** BUG
+### Review #29: ⭐️⭐️ from James Miller
+**Contact:** james.miller@example.com | **Device:** Google Pixel 7
 
-> "The GPS map tells me I'm in the middle of the Atlantic Ocean while I'm walking my Bunny in Berlin."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #30: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** Samsung S23 | **Category Hint:** FEATURE
+### Review #30: ⭐️⭐️⭐️ from James Rodriguez
+**Contact:** james.rodriguez@example.com | **Device:** OnePlus 11
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Dog (Golden Retriever) without my full login."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #31: ⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #31: ⭐️⭐️ from John Davis
+**Contact:** john.davis@example.com | **Device:** iPhone 15
 
-> "I'm confused about the 'High Five' quest. My Pet Rock doesn't have hands. Any tips for reptiles?"
+> "It would be amazing if the app could sync with my smart collar. Tracking African Grey Parrot steps manually is a bit tedious and having that data pulled in automatically would be a huge time saver. Love the daily quest ideas though!"
 
 ---
 
-### Review #32: ⭐️⭐️⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Xiaomi tablet | **Category Hint:** FEATURE
+### Review #32: ⭐️ from Elizabeth Johnson
+**Contact:** elizabeth.johnson@example.com | **Device:** iPad Pro
 
-> "I wish there was an AR mode where I could see digital treats in the park using my Xiaomi tablet camera."
+> "I'm unable to log in to my account on my iPad Pro despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #33: ⭐️ Review from Hamster Owner
-**Device:** iPhone 15 Pro | **Category Hint:** BUG
+### Review #33: ⭐️⭐️⭐️⭐️⭐️ from Mary Martinez
+**Contact:** mary.martinez@example.com | **Device:** OnePlus 11
 
-> "Total nightmare! My Hamster profile deleted itself after the last update. I lost 3 months of data."
+> "I'm unable to log in to my account on my OnePlus 11 despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #34: ⭐️⭐️⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** Samsung S23 | **Category Hint:** HAPPY
+### Review #34: ⭐️ from James Garcia
+**Contact:** james.garcia@example.com | **Device:** Google Pixel 7
 
-> "Best pet app ever. The community photos of Hedgehog are so cute. Highly recommend!"
+> "I'm unable to log in to my account on my Google Pixel 7 despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #35: ⭐️⭐️⭐️ Review from Dog Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #35: ⭐️⭐️⭐️ from Robert Jones
+**Contact:** robert.jones@example.com | **Device:** Samsung Galaxy S23
 
-> "I'm confused about the 'High Five' quest. My Dog (Golden Retriever) doesn't have hands. Any tips for reptiles?"
+> "My Samsung Galaxy S23's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #36: ⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #36: ⭐️ from Linda Brown
+**Contact:** linda.brown@example.com | **Device:** OnePlus 11
 
-> "I'm confused about the 'High Five' quest. My Cat (Siamese) doesn't have hands. Any tips for reptiles?"
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Holland Lop Bunny. Otherwise, great app!"
 
 ---
 
-### Review #37: ⭐️⭐️⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Samsung S23 | **Category Hint:** FEATURE
+### Review #37: ⭐️ from James Garcia
+**Contact:** james.garcia@example.com | **Device:** iPad Pro
 
-> "I wish there was an AR mode where I could see digital treats in the park using my Samsung S23 camera."
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Siamese Cat. Otherwise, great app!"
 
 ---
 
-### Review #38: ⭐️⭐️⭐️⭐️⭐️ Review from Cat Owner
-**Device:** iPad Air | **Category Hint:** HAPPY
+### Review #38: ⭐️ from Patricia Rodriguez
+**Contact:** patricia.rodriguez@example.com | **Device:** iPhone 15
 
-> "So simple yet so effective. My Cat (Siamese) and I are bonding like never before. 5 stars!"
+> "My iPhone 15's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #39: ⭐️⭐️⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** iPad Air | **Category Hint:** FEATURE
+### Review #39: ⭐️⭐️⭐️ from Michael Williams
+**Contact:** michael.williams@example.com | **Device:** iPad Pro
 
-> "I wish there was an AR mode where I could see digital treats in the park using my iPad Air camera."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #40: ⭐️⭐️⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** Samsung S23 | **Category Hint:** FEATURE
+### Review #40: ⭐️⭐️⭐️ from Linda Garcia
+**Contact:** linda.garcia@example.com | **Device:** Google Pixel 7
 
-> "Love the app! It would be even better if we could have a 'Group Quest' mode for Lizard (Bearded Dragon) clubs."
+> "My Google Pixel 7's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #41: ⭐️⭐️⭐️⭐️⭐️ Review from Sugar Owner
-**Device:** iPhone 15 Pro | **Category Hint:** FEATURE
+### Review #41: ⭐️⭐️⭐️⭐️⭐️ from William Garcia
+**Contact:** william.garcia@example.com | **Device:** OnePlus 11
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Sugar Glider without my full login."
+> "I really love using this for my Siamese Cat but I wish there was a way to share profiles with my family. My husband and I both take care of the Siamese Cat and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #42: ⭐️⭐️⭐️ Review from Sugar Owner
-**Device:** iPhone 15 Pro | **Category Hint:** USAGE
+### Review #42: ⭐️⭐️ from William Brown
+**Contact:** william.brown@example.com | **Device:** OnePlus 11
 
-> "How do I reset my password? The link in the settings menu just opens a blank page on my iPhone 15 Pro."
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
 
 ---
 
-### Review #43: ⭐️⭐️⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** Xiaomi tablet | **Category Hint:** HAPPY
+### Review #43: ⭐️ from Linda Rodriguez
+**Contact:** linda.rodriguez@example.com | **Device:** Google Pixel 7
 
-> "So simple yet so effective. My Hedgehog and I are bonding like never before. 5 stars!"
+> "The app completely freezes when I try to save the Corn Snake's morning agility progress. I've tried restarting my Google Pixel 7 but it happens every time I use the 'New Quest' button. This is really frustrating since I can't track our training sessions."
 
 ---
 
-### Review #44: ⭐️⭐️⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** Old Motorola | **Category Hint:** HAPPY
+### Review #44: ⭐️⭐️⭐️ from Elizabeth Martinez
+**Contact:** elizabeth.martinez@example.com | **Device:** Samsung Galaxy S23
 
-> "Finally an app that understands Hamster owners. The daily quests are super creative."
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Betta Fish. Otherwise, great app!"
 
 ---
 
-### Review #45: ⭐️⭐️⭐️ Review from Dog Owner
-**Device:** Old Motorola | **Category Hint:** USAGE
+### Review #45: ⭐️ from Michael Smith
+**Contact:** michael.smith@example.com | **Device:** iPhone 13 mini
 
-> "I'm confused about the 'High Five' quest. My Dog (Golden Retriever) doesn't have hands. Any tips for reptiles?"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #46: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** iPhone 15 Pro | **Category Hint:** FEATURE
+### Review #46: ⭐️⭐️⭐️⭐️⭐️ from James Smith
+**Contact:** james.smith@example.com | **Device:** OnePlus 11
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Bunny without my full login."
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Betta Fish. Otherwise, great app!"
 
 ---
 
-### Review #47: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** iPad Air | **Category Hint:** HAPPY
+### Review #47: ⭐️⭐️⭐️ from James Martinez
+**Contact:** james.martinez@example.com | **Device:** Google Pixel 7
 
-> "PetQuest is a game-changer! My Dog (Golden Retriever) is so much more active now. Beautiful UI."
+> "I accidentally selected the wrong breed during the initial setup of my Sugar Glider. Is there a way to change the profile details after they've been saved or do I have to delete and start over? I can't find an edit button."
 
 ---
 
-### Review #48: ⭐️⭐️⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** Samsung S23 | **Category Hint:** HAPPY
+### Review #48: ⭐️⭐️⭐️⭐️⭐️ from Jennifer Martinez
+**Contact:** jennifer.martinez@example.com | **Device:** iPhone 15
 
-> "So simple yet so effective. My Hedgehog and I are bonding like never before. 5 stars!"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #49: ⭐️⭐️⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Samsung S23 | **Category Hint:** FEATURE
+### Review #49: ⭐️⭐️⭐️⭐️⭐️ from Linda Miller
+**Contact:** linda.miller@example.com | **Device:** Samsung Galaxy S23
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Cat (Siamese) without my full login."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #50: ⭐️⭐️⭐️⭐️⭐️ Review from Goldfish Owner
-**Device:** Old Motorola | **Category Hint:** FEATURE
+### Review #50: ⭐️ from Jennifer Miller
+**Contact:** jennifer.miller@example.com | **Device:** iPhone 13 mini
 
-> "Please add a 'Medical Log' feature to store my Goldfish's vaccine records and vet visit notes."
+> "After the last update, all my Betta Fish's historical logs have disappeared from the app. I had over 50 completed quests saved and now the profile is completely blank. Help!"
 
 ---
 
-### Review #51: ⭐️ Review from Cat Owner
-**Device:** Samsung S23 | **Category Hint:** BUG
+### Review #51: ⭐️⭐️⭐️ from James Miller
+**Contact:** james.miller@example.com | **Device:** iPad Pro
 
-> "The app crashed specifically when I tried to record Cat (Siamese)'s nap time. Using Samsung S23 on iOS 17."
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an iPad Pro and I'm stuck at the entry page."
 
 ---
 
-### Review #52: ⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #52: ⭐️⭐️⭐️⭐️ from Jennifer Miller
+**Contact:** jennifer.miller@example.com | **Device:** OnePlus 11
 
-> "Why does the app need access to my contacts just to track a Pet Rock walk? Seems unnecessary."
+> "My OnePlus 11's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #53: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** Xiaomi tablet | **Category Hint:** FEATURE
+### Review #53: ⭐️⭐️⭐️⭐️ from Patricia Smith
+**Contact:** patricia.smith@example.com | **Device:** OnePlus 11
 
-> "I wish there was an AR mode where I could see digital treats in the park using my Xiaomi tablet camera."
+> "After the last update, all my African Grey Parrot's historical logs have disappeared from the app. I had over 50 completed quests saved and now the profile is completely blank. Help!"
 
 ---
 
-### Review #54: ⭐️⭐️⭐️⭐️⭐️ Review from Parrot Owner
-**Device:** iPad Air | **Category Hint:** FEATURE
+### Review #54: ⭐️⭐️⭐️ from Michael Martinez
+**Contact:** michael.martinez@example.com | **Device:** iPad Pro
 
-> "Love the app! It would be even better if we could have a 'Group Quest' mode for Parrot (African Grey) clubs."
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Golden Retriever. Otherwise, great app!"
 
 ---
 
-### Review #55: ⭐️ Review from Dog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** BUG
+### Review #55: ⭐️⭐️⭐️⭐️⭐️ from Elizabeth Garcia
+**Contact:** elizabeth.garcia@example.com | **Device:** OnePlus 11
 
-> "The app crashed specifically when I tried to record Dog (Golden Retriever)'s feeding frenzy. Using iPhone 15 Pro on iOS 17."
+> "Is there any way to add more than one pet to a single account? I have two Corn Snakes and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #56: ⭐️⭐️⭐️ Review from Parrot Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #56: ⭐️⭐️ from Michael Smith
+**Contact:** michael.smith@example.com | **Device:** iPhone 15
 
-> "I accidentally selected 'Parrot (African Grey)' but I actually have a Hamster. How do I change the species?"
+> "I accidentally selected the wrong breed during the initial setup of my Sugar Glider. Is there a way to change the profile details after they've been saved or do I have to delete and start over? I can't find an edit button."
 
 ---
 
-### Review #57: ⭐️⭐️⭐️⭐️⭐️ Review from Sugar Owner
-**Device:** Samsung S23 | **Category Hint:** HAPPY
+### Review #57: ⭐️⭐️⭐️ from Linda Jones
+**Contact:** linda.jones@example.com | **Device:** OnePlus 11
 
-> "So simple yet so effective. My Sugar Glider and I are bonding like never before. 5 stars!"
+> "After the last update, all my Corn Snake's historical logs have disappeared from the app. I had over 50 completed quests saved and now the profile is completely blank. Help!"
 
 ---
 
-### Review #58: ⭐️ Review from Lizard Owner
-**Device:** iPad Air | **Category Hint:** BUG
+### Review #58: ⭐️⭐️⭐️ from Mary Davis
+**Contact:** mary.davis@example.com | **Device:** iPad Pro
 
-> "Total nightmare! My Lizard (Bearded Dragon) profile deleted itself after the last update. I lost 3 months of data."
+> "I really love using this for my Holland Lop Bunny but I wish there was a way to share profiles with my family. My husband and I both take care of the Holland Lop Bunny and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #59: ⭐️⭐️⭐️ Review from Parrot Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #59: ⭐️⭐️ from John Garcia
+**Contact:** john.garcia@example.com | **Device:** iPad Pro
 
-> "Why does the app need access to my contacts just to track a Parrot (African Grey) walk? Seems unnecessary."
+> "I'm unable to log in to my account on my iPad Pro despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #60: ⭐️ Review from Goldfish Owner
-**Device:** iPhone 15 Pro | **Category Hint:** BUG
+### Review #60: ⭐️⭐️⭐️ from Robert Miller
+**Contact:** robert.miller@example.com | **Device:** iPhone 15
 
-> "The app crashed specifically when I tried to record Goldfish's nap time. Using iPhone 15 Pro on iOS 17."
+> "The app completely freezes when I try to save the Betta Fish's daily walk progress. I've tried restarting my iPhone 15 but it happens every time I use the 'New Quest' button. This is really frustrating since I can't track our training sessions."
 
 ---
 
-### Review #61: ⭐️⭐️⭐️⭐️⭐️ Review from Goldfish Owner
-**Device:** iPad Air | **Category Hint:** FEATURE
+### Review #61: ⭐️⭐️⭐️⭐️⭐️ from Linda Jones
+**Contact:** linda.jones@example.com | **Device:** OnePlus 11
 
-> "I wish there was an AR mode where I could see digital treats in the park using my iPad Air camera."
+> "I really love using this for my Betta Fish but I wish there was a way to share profiles with my family. My husband and I both take care of the Betta Fish and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #62: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Xiaomi tablet | **Category Hint:** FEATURE
+### Review #62: ⭐️⭐️ from John Davis
+**Contact:** john.davis@example.com | **Device:** Samsung Galaxy S23
 
-> "Great for my Bunny. Can you add an integration with smart collars so the steps sync automatically?"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #63: ⭐️⭐️⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** FEATURE
+### Review #63: ⭐️ from Elizabeth Jones
+**Contact:** elizabeth.jones@example.com | **Device:** OnePlus 11
 
-> "Please add a 'Medical Log' feature to store my Hedgehog's vaccine records and vet visit notes."
+> "I'm unable to log in to my account on my OnePlus 11 despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #64: ⭐️ Review from Dog Owner
-**Device:** Google Pixel 8 | **Category Hint:** BUG
+### Review #64: ⭐️⭐️⭐️⭐️⭐️ from Michael Davis
+**Contact:** michael.davis@example.com | **Device:** iPhone 13 mini
 
-> "The app crashed specifically when I tried to record Dog (Golden Retriever)'s jumping through hoops. Using Google Pixel 8 on iOS 17."
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the iPhone 13 mini. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #65: ⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Samsung S23 | **Category Hint:** USAGE
+### Review #65: ⭐️⭐️⭐️⭐️ from John Brown
+**Contact:** john.brown@example.com | **Device:** Google Pixel 7
 
-> "The subscription is great but I can't find the 'Cancel' button anywhere. Is it hidden?"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #66: ⭐️ Review from Bunny Owner
-**Device:** Old Motorola | **Category Hint:** BUG
+### Review #66: ⭐️⭐️⭐️ from John Brown
+**Contact:** john.brown@example.com | **Device:** iPhone 13 mini
 
-> "Sync error! My Old Motorola says I'm Level 5 but my tablet says I'm Level 1. Fix the cloud sync!"
+> "I'm unable to log in to my account on my iPhone 13 mini despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #67: ⭐️⭐️⭐️⭐️⭐️ Review from Sugar Owner
-**Device:** iPhone 15 Pro | **Category Hint:** HAPPY
+### Review #67: ⭐️⭐️⭐️⭐️⭐️ from Elizabeth Brown
+**Contact:** elizabeth.brown@example.com | **Device:** iPhone 15
 
-> "Best pet app ever. The community photos of Sugar Glider are so cute. Highly recommend!"
+> "My iPhone 15's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #68: ⭐️ Review from Dog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** BUG
+### Review #68: ⭐️⭐️⭐️ from James Garcia
+**Contact:** james.garcia@example.com | **Device:** Samsung Galaxy S23
 
-> "Sync error! My iPhone 15 Pro says I'm Level 5 but my tablet says I'm Level 1. Fix the cloud sync!"
+> "The app completely freezes when I try to save the Bearded Dragon's nap schedule progress. I've tried restarting my Samsung Galaxy S23 but it happens every time I use the 'New Quest' button. This is really frustrating since I can't track our training sessions."
 
 ---
 
-### Review #69: ⭐️⭐️⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Samsung S23 | **Category Hint:** HAPPY
+### Review #69: ⭐️ from Elizabeth Smith
+**Contact:** elizabeth.smith@example.com | **Device:** Google Pixel 7
 
-> "Matches my Pet Rock's energy perfectly. We do 3 quests every morning now."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #70: ⭐️⭐️⭐️⭐️⭐️ Review from Parrot Owner
-**Device:** iPhone 15 Pro | **Category Hint:** HAPPY
+### Review #70: ⭐️⭐️ from Robert Garcia
+**Contact:** robert.garcia@example.com | **Device:** iPad Pro
 
-> "Matches my Parrot (African Grey)'s energy perfectly. We do 3 quests every morning now."
+> "The 'High Five' quest seems impossible for my Corn Snake because of their size. Are there alternative versions of quests for smaller animals? I'm currently stuck on the first level of the training pack."
 
 ---
 
-### Review #71: ⭐️⭐️⭐️⭐️⭐️ Review from Dog Owner
-**Device:** iPad Air | **Category Hint:** HAPPY
+### Review #71: ⭐️⭐️⭐️ from Robert Johnson
+**Contact:** robert.johnson@example.com | **Device:** OnePlus 11
 
-> "Best pet app ever. The community photos of Dog (Golden Retriever) are so cute. Highly recommend!"
+> "I really love using this for my French Bulldog but I wish there was a way to share profiles with my family. My husband and I both take care of the French Bulldog and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #72: ⭐️ Review from Cat Owner
-**Device:** Google Pixel 8 | **Category Hint:** BUG
+### Review #72: ⭐️⭐️ from Robert Miller
+**Contact:** robert.miller@example.com | **Device:** Google Pixel 7
 
-> "The GPS map tells me I'm in the middle of the Atlantic Ocean while I'm walking my Cat (Siamese) in Berlin."
+> "Is there any way to add more than one pet to a single account? I have two Syrian Hamsters and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #73: ⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Google Pixel 8 | **Category Hint:** USAGE
+### Review #73: ⭐️⭐️⭐️⭐️⭐️ from Mary Brown
+**Contact:** mary.brown@example.com | **Device:** iPhone 13 mini
 
-> "I accidentally selected 'Cat (Siamese)' but I actually have a Dog (Golden Retriever). How do I change the species?"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #74: ⭐️⭐️⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** Xiaomi tablet | **Category Hint:** FEATURE
+### Review #74: ⭐️⭐️⭐️⭐️ from Linda Garcia
+**Contact:** linda.garcia@example.com | **Device:** OnePlus 11
 
-> "Great for my Lizard (Bearded Dragon). Can you add an integration with smart collars so the steps sync automatically?"
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the OnePlus 11. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #75: ⭐️⭐️⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Xiaomi tablet | **Category Hint:** HAPPY
+### Review #75: ⭐️⭐️⭐️⭐️ from Michael Rodriguez
+**Contact:** michael.rodriguez@example.com | **Device:** OnePlus 11
 
-> "Best pet app ever. The community photos of Pet Rock are so cute. Highly recommend!"
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Corn Snake. Otherwise, great app!"
 
 ---
 
-### Review #76: ⭐️ Review from Pet Owner
-**Device:** Xiaomi tablet | **Category Hint:** BUG
+### Review #76: ⭐️⭐️⭐️⭐️ from Jennifer Martinez
+**Contact:** jennifer.martinez@example.com | **Device:** Google Pixel 7
 
-> "The GPS map tells me I'm in the middle of the Atlantic Ocean while I'm walking my Pet Rock in Berlin."
+> "Is there any way to add more than one pet to a single account? I have two Betta Fishs and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #77: ⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** iPhone 15 Pro | **Category Hint:** USAGE
+### Review #77: ⭐️⭐️⭐️⭐️⭐️ from Patricia Brown
+**Contact:** patricia.brown@example.com | **Device:** iPad Pro
 
-> "I accidentally selected 'Hamster' but I actually have a Hedgehog. How do I change the species?"
+> "Is there any way to add more than one pet to a single account? I have two Corn Snakes and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #78: ⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** iPhone 15 Pro | **Category Hint:** USAGE
+### Review #78: ⭐️⭐️ from James Johnson
+**Contact:** james.johnson@example.com | **Device:** OnePlus 11
 
-> "I'm confused about the 'High Five' quest. My Hamster doesn't have hands. Any tips for reptiles?"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #79: ⭐️⭐️⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** iPad Air | **Category Hint:** HAPPY
+### Review #79: ⭐️⭐️⭐️ from William Johnson
+**Contact:** william.johnson@example.com | **Device:** iPhone 15
 
-> "PetQuest is a game-changer! My Hamster is so much more active now. Beautiful UI."
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an iPhone 15 and I'm stuck at the entry page."
 
 ---
 
-### Review #80: ⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Samsung S23 | **Category Hint:** USAGE
+### Review #80: ⭐️⭐️ from Mary Brown
+**Contact:** mary.brown@example.com | **Device:** Samsung Galaxy S23
 
-> "I accidentally selected 'Bunny' but I actually have a Pet Rock. How do I change the species?"
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Golden Retriever. Otherwise, great app!"
 
 ---
 
-### Review #81: ⭐️ Review from Cat Owner
-**Device:** iPhone 15 Pro | **Category Hint:** BUG
+### Review #81: ⭐️⭐️⭐️⭐️⭐️ from John Rodriguez
+**Contact:** john.rodriguez@example.com | **Device:** Samsung Galaxy S23
 
-> "I can't see the 'Finish Quest' button on my iPhone 15 Pro. It seems to be hidden behind the footer."
+> "The 'High Five' quest seems impossible for my Sugar Glider because of their size. Are there alternative versions of quests for smaller animals? I'm currently stuck on the first level of the training pack."
 
 ---
 
-### Review #82: ⭐️⭐️⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Google Pixel 8 | **Category Hint:** FEATURE
+### Review #82: ⭐️ from Patricia Miller
+**Contact:** patricia.miller@example.com | **Device:** iPhone 13 mini
 
-> "Please add a 'Medical Log' feature to store my Cat (Siamese)'s vaccine records and vet visit notes."
+> "The app completely freezes when I try to save the Betta Fish's nap schedule progress. I've tried restarting my iPhone 13 mini but it happens every time I use the 'New Quest' button. This is really frustrating since I can't track our training sessions."
 
 ---
 
-### Review #83: ⭐️⭐️⭐️⭐️⭐️ Review from Goldfish Owner
-**Device:** Xiaomi tablet | **Category Hint:** HAPPY
+### Review #83: ⭐️⭐️ from William Jones
+**Contact:** william.jones@example.com | **Device:** iPad Pro
 
-> "Finally an app that understands Goldfish owners. The daily quests are super creative."
+> "It would be amazing if the app could sync with my smart collar. Tracking French Bulldog steps manually is a bit tedious and having that data pulled in automatically would be a huge time saver. Love the daily quest ideas though!"
 
 ---
 
-### Review #84: ⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #84: ⭐️⭐️ from Linda Garcia
+**Contact:** linda.garcia@example.com | **Device:** iPhone 13 mini
 
-> "I'm confused about the 'High Five' quest. My Hamster doesn't have hands. Any tips for reptiles?"
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #85: ⭐️⭐️⭐️⭐️⭐️ Review from Hedgehog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** HAPPY
+### Review #85: ⭐️⭐️⭐️ from Jennifer Garcia
+**Contact:** jennifer.garcia@example.com | **Device:** iPhone 13 mini
 
-> "So simple yet so effective. My Hedgehog and I are bonding like never before. 5 stars!"
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the iPhone 13 mini. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #86: ⭐️ Review from Dog Owner
-**Device:** iPhone 15 Pro | **Category Hint:** BUG
+### Review #86: ⭐️ from Linda Smith
+**Contact:** linda.smith@example.com | **Device:** Samsung Galaxy S23
 
-> "I can't see the 'Finish Quest' button on my iPhone 15 Pro. It seems to be hidden behind the footer."
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
 
 ---
 
-### Review #87: ⭐️⭐️⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** Xiaomi tablet | **Category Hint:** FEATURE
+### Review #87: ⭐️⭐️⭐️⭐️ from Robert Martinez
+**Contact:** robert.martinez@example.com | **Device:** Google Pixel 7
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Hamster without my full login."
+> "I'm unable to log in to my account on my Google Pixel 7 despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #88: ⭐️⭐️⭐️⭐️⭐️ Review from Parrot Owner
-**Device:** iPhone 15 Pro | **Category Hint:** HAPPY
+### Review #88: ⭐️⭐️⭐️ from Linda Rodriguez
+**Contact:** linda.rodriguez@example.com | **Device:** Google Pixel 7
 
-> "Matches my Parrot (African Grey)'s energy perfectly. We do 3 quests every morning now."
+> "I really love using this for my African Grey Parrot but I wish there was a way to share profiles with my family. My husband and I both take care of the African Grey Parrot and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #89: ⭐️⭐️⭐️ Review from Cat Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #89: ⭐️⭐️⭐️⭐️ from Mary Martinez
+**Contact:** mary.martinez@example.com | **Device:** iPhone 13 mini
 
-> "How do I reset my password? The link in the settings menu just opens a blank page on my Xiaomi tablet."
+> "The GPS tracking for our Bearded Dragon walks is way off on my iPhone 13 mini. It shows us walking through buildings and across the river when we were just in the park. My total distance is also doubled."
 
 ---
 
-### Review #90: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** iPad Air | **Category Hint:** FEATURE
+### Review #90: ⭐️⭐️ from James Garcia
+**Contact:** james.garcia@example.com | **Device:** iPhone 15
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Bunny without my full login."
+> "I accidentally selected the wrong breed during the initial setup of my Betta Fish. Is there a way to change the profile details after they've been saved or do I have to delete and start over? I can't find an edit button."
 
 ---
 
-### Review #91: ⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** iPad Air | **Category Hint:** USAGE
+### Review #91: ⭐️⭐️⭐️⭐️ from Robert Williams
+**Contact:** robert.williams@example.com | **Device:** iPhone 15
 
-> "I accidentally selected 'Lizard (Bearded Dragon)' but I actually have a Parrot (African Grey). How do I change the species?"
+> "I'm unable to log in to my account on my iPhone 15 despite knowing my password. It keeps giving me a generic 'Authentication Error' message but I can log in fine on the web. Please look into this."
 
 ---
 
-### Review #92: ⭐️⭐️⭐️⭐️⭐️ Review from Parrot Owner
-**Device:** iPad Air | **Category Hint:** FEATURE
+### Review #92: ⭐️⭐️⭐️⭐️⭐️ from James Davis
+**Contact:** james.davis@example.com | **Device:** iPad Pro
 
-> "Can we get a 'Pet Sitter' mode? I want my walker to be able to check off quests for my Parrot (African Grey) without my full login."
+> "My iPad Pro's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
 
 ---
 
-### Review #93: ⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #93: ⭐️⭐️ from Michael Rodriguez
+**Contact:** michael.rodriguez@example.com | **Device:** OnePlus 11
 
-> "How do I reset my password? The link in the settings menu just opens a blank page on my Xiaomi tablet."
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an OnePlus 11 and I'm stuck at the entry page."
 
 ---
 
-### Review #94: ⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** Xiaomi tablet | **Category Hint:** USAGE
+### Review #94: ⭐️ from Mary Davis
+**Contact:** mary.davis@example.com | **Device:** Samsung Galaxy S23
 
-> "I'm confused about the 'High Five' quest. My Hamster doesn't have hands. Any tips for reptiles?"
+> "I really love using this for my Siamese Cat but I wish there was a way to share profiles with my family. My husband and I both take care of the Siamese Cat and we want to see the same quest history on our phones. Any plans for shared accounts?"
 
 ---
 
-### Review #95: ⭐️⭐️⭐️⭐️⭐️ Review from Hamster Owner
-**Device:** Xiaomi tablet | **Category Hint:** HAPPY
+### Review #95: ⭐️⭐️⭐️⭐️ from Michael Smith
+**Contact:** michael.smith@example.com | **Device:** iPhone 15
 
-> "Finally an app that understands Hamster owners. The daily quests are super creative."
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
 
 ---
 
-### Review #96: ⭐️⭐️⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Google Pixel 8 | **Category Hint:** FEATURE
+### Review #96: ⭐️⭐️ from William Smith
+**Contact:** william.smith@example.com | **Device:** Samsung Galaxy S23
 
-> "Great for my Pet Rock. Can you add an integration with smart collars so the steps sync automatically?"
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an Samsung Galaxy S23 and I'm stuck at the entry page."
 
 ---
 
-### Review #97: ⭐️ Review from Hedgehog Owner
-**Device:** Samsung S23 | **Category Hint:** BUG
+### Review #97: ⭐️⭐️⭐️⭐️⭐️ from William Martinez
+**Contact:** william.martinez@example.com | **Device:** Google Pixel 7
 
-> "The app crashed specifically when I tried to record Hedgehog's vet visit. Using Samsung S23 on iOS 17."
+> "Is there any way to add more than one pet to a single account? I have two Betta Fishs and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
 
 ---
 
-### Review #98: ⭐️⭐️⭐️ Review from Lizard Owner
-**Device:** iPhone 15 Pro | **Category Hint:** USAGE
+### Review #98: ⭐️⭐️ from Michael Davis
+**Contact:** michael.davis@example.com | **Device:** iPhone 15
 
-> "How do I reset my password? The link in the settings menu just opens a blank page on my iPhone 15 Pro."
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the iPhone 15. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
 
 ---
 
-### Review #99: ⭐️⭐️⭐️⭐️⭐️ Review from Bunny Owner
-**Device:** Old Motorola | **Category Hint:** HAPPY
+### Review #99: ⭐️⭐️⭐️⭐️⭐️ from Jennifer Davis
+**Contact:** jennifer.davis@example.com | **Device:** iPad Pro
 
-> "Finally an app that understands Bunny owners. The daily quests are super creative."
+> "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
 
 ---
 
-### Review #100: ⭐️⭐️⭐️ Review from Pet Owner
-**Device:** Samsung S23 | **Category Hint:** USAGE
+### Review #100: ⭐️⭐️⭐️⭐️⭐️ from Robert Garcia
+**Contact:** robert.garcia@example.com | **Device:** iPad Pro
 
-> "How do I reset my password? The link in the settings menu just opens a blank page on my Samsung S23."
+> "The GPS tracking for our Bearded Dragon walks is way off on my iPad Pro. It shows us walking through buildings and across the river when we were just in the park. My total distance is also doubled."
 
 ---
 
