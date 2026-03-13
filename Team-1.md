@@ -13,7 +13,7 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 ### Review #5: ⭐️⭐️⭐️ from Jennifer Smith
 **Contact:** jennifer.smith@example.com | **Device:** iPhone 15
 
-> "I really love using this for my African Grey Parrot but I wish there was a way to share profiles with my family. My husband and I both take care of the African Grey Parrot and we want to see the same quest history on our phones. Any plans for shared accounts?"
+> "I really love using this for my African Grey Parrot but I wish there was a way to share profiles with my family. My husband and I both take care of the African Grey Parrot and we want to see the same quest history on our phones. Any plans for shared accounts? Jennifer Smith jennifer.smith@example.com" 
 
 ---
 
