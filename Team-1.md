@@ -6,7 +6,7 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 ### Review #4: ⭐️⭐️⭐️ from Jennifer Brown
 **Contact:** jennifer.brown@example.com | **Device:** iPad Pro
 
-> "Is there any way to add more than one pet to a single account? I have two Betta Fishs and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition."
+> "Is there any way to add more than one pet to a single account? I have two Betta Fishs and having to log out and back in to switch profiles is quite clunky. A quick pet-switcher would be a fantastic addition. from Jennifer Brown jennifer.brown@example.com "
 
 ---
 
