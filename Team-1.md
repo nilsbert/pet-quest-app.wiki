@@ -6,9 +6,10 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 ---
 
 ### Review #1: ⭐️⭐️⭐️⭐️⭐️ from Patricia Garcia
-**Contact:** patricia.garcia@example.com | **Device:** Google Pixel 7
 
-> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Syrian Hamster. Otherwise, great app!"
+⭐️⭐️⭐️⭐️⭐️ from Patricia Garcia
+Contact: patricia.garcia@example.com | **Device:** Google Pixel 7
+"I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Syrian Hamster. Otherwise, great app!"
 
 ---
 
@@ -23,6 +24,8 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 **Contact:** james.rodriguez@example.com | **Device:** Google Pixel 7
 
 > "How do I report an inappropriate photo in the community feed? I saw some posts today that didn't have any pets in them and seemed like spam. I want to help keep the PetQuest community clean."
+⭐️⭐️ from Michael Davis
+michael.davis@example.com | **Device:** iPhone 15
 
 ---
 
