@@ -9,8 +9,7 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 
 ⭐️⭐️⭐️⭐️⭐️ from Patricia Garcia
 
-"I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Syrian Hamster. Otherwise, great app!"
-Contact: patricia.garcia@example.com |  Google Pixel 7
+"I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Syrian Hamster. Otherwise, great app!" Contact: [patricia.garcia@example.com](mailto:patricia.garcia@example.com) | Google Pixel 7
 
 
 ---
