@@ -7,15 +7,13 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 
 ### Review #1: ⭐️⭐️⭐️⭐️⭐️ from Mary Miller
 
-> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the iPhone 13 mini. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise."
-**Contact:** mary.miller@example.com | **Device:** iPhone 13 mini
+> "I'm trying to cancel my monthly subscription but the option isn't showing up in my account settings on the iPhone 13 mini. Could you please provide the steps to unsubscribe before the next billing cycle? Great content otherwise. mary.miller@example.com by Mary Miller Device:iPhone 13 mini"
 
 ---
 
 ### Review #2: ⭐️⭐️⭐️⭐️⭐️ from Mary Brown
 
-> "My iPhone 13 mini's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update."
-**Contact:** mary.brown@example.com | **Device:** iPhone 13 mini
+> "My iPhone 13 mini's screen cuts off the bottom of the quest description so I can't see what I'm supposed to do. It looks like the layout isn't optimized for smaller screens yet. I hope this gets fixed in the next update .Contact: Mary Brown mary.brown@example.com Device: iPhone 13 mini"
 
 ---
 
