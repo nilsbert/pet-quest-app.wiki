@@ -12,12 +12,13 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my Syrian Hamster. Otherwise, great app!"
 Contact: patricia.garcia@example.com |  Google Pixel 7
 
+
 ---
 
 ### Review #2: ⭐️⭐️ from Michael Davis
 **Contact:** michael.davis@example.com | **Device:** iPhone 15
 
-> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an iPhone 15 and I'm stuck at the entry page."
+> "I forgot my login password and I can't find the 'Forgot Password' link anywhere on the login screen. Can someone guide me on how to reset it? I'm using an iPhone 15 and I'm stuck at the entry page." Contact: patricia.garcia@example.com |  Google Pixel 7
 
 ---
 
