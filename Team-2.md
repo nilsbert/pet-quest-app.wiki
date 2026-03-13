@@ -7,15 +7,13 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 
 ### Review #1: ⭐️⭐️⭐️⭐️⭐️ from Robert Smith
 
-> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my French Bulldog. Otherwise, great app!"
-**Contact:** robert.smith@example.com | **Device:** iPhone 15
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my French Bulldog. Otherwise, great app! Robert Smith robert.smith@example.com "
 
 ---
 
 ### Review #2: ⭐️⭐️ from Mary Brown
 
-> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my French Bulldog. Otherwise, great app!"
-**Contact:** mary.brown@example.com | **Device:** iPhone 15
+> "I'd love to see an 'Offline Mode' for when we go hiking in areas without cell service. Currently the map doesn't load and I can't start any of the high-altitude quests for my French Bulldog. Otherwise, great app! mary.brown@example.com Mary Brown Device iPhone 15" 
 
 ---
 
