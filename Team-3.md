@@ -7,16 +7,14 @@ Your objective: Identify potential bugs, user stories, and support issues from t
 
 ### Review #1: ⭐️ from Linda Williams
 
-> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great!"
-**Contact:** linda.williams@example.com | **Device:** iPhone 13 mini
+> "Could you add a reminders feature for things like vet appointments and medication? Right now I have to use a separate app for that but having everything in PetQuest would be perfect. The community photos are great! linda.williams@example.com by Linda Williams Device: iPhone 13 mini"
 
 ---
 
 ### Review #2: ⭐️⭐️ from Robert Miller
 
 
-> "The 'High Five' quest seems impossible for my African Grey Parrot because of their size. Are there alternative versions of quests for smaller animals? I'm currently stuck on the first level of the training pack."´
-**Contact:** robert.miller@example.com | **Device:** Google Pixel 7
+> "The 'High Five' quest seems impossible for my African Grey Parrot because of their size. Are there alternative versions of quests for smaller animals? I'm currently stuck on the first level of the training pack.  Robert Miller robert.miller@example.com Device Google Pixel 7"
 
 ---
 
